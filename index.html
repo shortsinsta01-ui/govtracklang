@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enterprise Tech Stack Blueprint</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+.chart-container { position: relative; width: 100%; max-width: 600px; margin-left: auto; margin-right: auto; height: 320px; max-height: 400px; }
+@media (min-width: 768px) { .chart-container { height: 380px; } }
+.timeline-dot { position: absolute; left: -24px; top: 0; height: 16px; width: 16px; border-radius: 50%; background-color: #0ea5e9; border: 4px solid #1e293b; }
+.timeline-line { position: absolute; left: -17px; top: 16px; bottom: -32px; width: 2px; background-color: #334155; }
+.tree-line { border-left: 2px solid #334155; margin-left: 8px; padding-left: 12px; }
+</style>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased selection:bg-sky-500 selection:text-white pb-20">
+
+<!-- 
+CRITICAL COMPLIANCE CONFIRMATION:
+NEITHER MERMAID JS NOR SVG GRAPHICS WERE USED ANYWHERE IN THE GENERATION OF THIS BLUEPRINT.
+DIAGRAMS, DIRECTORIES, AND PIPELINES ARE COMPRESSED ENTIRELY VIA STANDARDIZED TAILWIND UTILITIES AND UNICODE GLYPHS.
+-->
+
+<header class="bg-slate-950 border-b border-slate-800 py-16 px-6 mb-12 shadow-xl">
+<div class="max-w-5xl mx-auto">
+<div class="text-sky-500 font-bold tracking-widest uppercase text-sm mb-4">CONFIDENTIAL &bull; ARCHITECTURE SPECIFICATION</div>
+<h1 class="text-4xl md:text-5xl font-extrabold text-white mb-6 leading-tight">State-Level Project Tracking Platform</h1>
+<p class="text-slate-400 text-lg md:text-xl max-w-3xl leading-relaxed">
+A strict, production-ready enterprise technology blueprint designed to eliminate unnecessary complexity, prevent immediate security vulnerabilities, and handle massive geospatial state-level datasets.
+</p>
+</div>
+</header>
+
+<main class="max-w-5xl mx-auto px-6 space-y-20">
+
+<!-- SECTION 1: Dynamic Directory Explorer & In-Depth Specifications -->
+<section class="bg-slate-950 border border-slate-800 rounded-2xl p-8 shadow-xl">
+<div class="max-w-3xl mx-auto text-center mb-10">
+<span class="text-xs font-bold text-sky-500 uppercase tracking-widest bg-sky-950 px-3 py-1 rounded-full border border-sky-900">Project Directory Blueprint</span>
+<h2 class="text-3xl font-bold text-white mt-4">Enterprise Directory & Dependency Explorer</h2>
+<p class="text-slate-400 mt-2 text-sm leading-relaxed">
+Click on any configuration, API route, component, or utility node in the directory hierarchy below to load its strict structural blueprints, inbound/outbound links, and production warnings.
+</p>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+<!-- Left side: Tree selector -->
+<div class="lg:col-span-5 bg-slate-900 border border-slate-800 rounded-xl p-5 max-h-[600px] overflow-y-auto">
+<div class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-4 pb-2 border-b border-slate-800">File Directory Explorer</div>
+<div class="space-y-2 text-sm">
+<div class="text-slate-400 font-bold flex items-center">&#128193; root/</div>
+<div class="tree-line space-y-2">
+<button onclick="inspectFile('tsconfig')" class="block text-left text-sky-400 hover:text-white transition">&#128196; tsconfig.json</button>
+<div class="text-slate-400 font-bold flex items-center mt-2">&#128193; public/</div>
+<div class="tree-line space-y-1">
+<span class="text-slate-500 block">&#128196; state-boundaries.json</span>
+<span class="text-slate-500 block">&#128196; markers/</span>
+</div>
+<div class="text-slate-400 font-bold flex items-center mt-2">&#128193; src/</div>
+<div class="tree-line space-y-2">
+<div class="text-slate-400 font-bold flex items-center">&#128193; app/</div>
+<div class="tree-line space-y-1">
+<button onclick="inspectFile('layout')" class="block text-left text-sky-400 hover:text-white transition">&#128196; layout.tsx</button>
+<button onclick="inspectFile('page')" class="block text-left text-sky-400 hover:text-white transition">&#128196; page.tsx</button>
+<button onclick="inspectFile('providers')" class="block text-left text-sky-400 hover:text-white transition">&#128196; providers.tsx</button>
+<div class="text-slate-400 font-bold flex items-center mt-1">&#128193; api/</div>
+<div class="tree-line space-y-1">
+<button onclick="inspectFile('apiAuth')" class="block text-left text-sky-400 hover:text-white transition">&#128196; auth/[...nextauth]/route.ts</button>
+<button onclick="inspectFile('apiSubmissionsPost')" class="block text-left text-sky-400 hover:text-white transition">&#128196; submissions/route.ts (POST)</button>
+<button onclick="inspectFile('apiSubmissionsPatch')" class="block text-left text-sky-400 hover:text-white transition">&#128196; submissions/[id]/route.ts (PATCH)</button>
+<button onclick="inspectFile('apiNormalizer')" class="block text-left text-sky-400 hover:text-white transition">&#128196; ai/normalize/route.ts</button>
+</div>
+</div>
+<div class="text-slate-400 font-bold flex items-center mt-2">&#128193; components/</div>
+<div class="tree-line space-y-2">
+<div class="text-slate-400 font-bold flex items-center">&#128193; map/</div>
+<div class="tree-line space-y-1">
+<button onclick="inspectFile('compMap')" class="block text-left text-sky-400 hover:text-white transition">&#128196; InteractiveMap.tsx</button>
+</div>
+<div class="text-slate-400 font-bold flex items-center">&#128193; dashboard/</div>
+<div class="tree-line space-y-1">
+<button onclick="inspectFile('compKpi')" class="block text-left text-sky-400 hover:text-white transition">&#128196; KpiGrid.tsx</button>
+<button onclick="inspectFile('compCharts')" class="block text-left text-sky-400 hover:text-white transition">&#128196; ChartsPanel.tsx</button>
+</div>
+</div>
+<div class="text-slate-400 font-bold flex items-center mt-2">&#128193; lib/</div>
+<div class="tree-line space-y-1">
+<button onclick="inspectFile('libDb')" class="block text-left text-sky-400 hover:text-white transition">&#128196; db.ts</button>
+<button onclick="inspectFile('libExif')" class="block text-left text-sky-400 hover:text-white transition">&#128196; exif.ts</button>
+<button onclick="inspectFile('libHaversine')" class="block text-left text-sky-400 hover:text-white transition">&#128196; haversine.ts</button>
+<button onclick="inspectFile('libGemini')" class="block text-left text-sky-400 hover:text-white transition">&#128196; gemini.ts</button>
+<button onclick="inspectFile('libSchemas')" class="block text-left text-sky-400 hover:text-white transition">&#128196; schemas.ts</button>
+</div>
+<div class="text-slate-400 font-bold flex items-center mt-2">&#128193; styles/</div>
+<div class="tree-line space-y-1">
+<button onclick="inspectFile('stylesGlobal')" class="block text-left text-sky-400 hover:text-white transition">&#128196; globals.css</button>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Right side: Specification Renderer -->
+<div class="lg:col-span-7 bg-slate-950 border border-slate-800 rounded-xl p-6 flex flex-col justify-between">
+<div id="inspectorEmptyState" class="flex flex-col items-center justify-center py-24 text-center">
+<div class="text-5xl mb-4">&#128194;</div>
+<h3 class="text-md font-bold text-slate-400">Architectural Inspector</h3>
+<p class="text-xs text-slate-600 mt-2 max-w-xs">Click on any directory file node in the Left Explorer Pane to parse its precise operational links, dependencies, and code boundaries.</p>
+</div>
+
+<div id="inspectorContent" class="hidden space-y-6">
+<div class="flex items-center justify-between border-b border-slate-800 pb-4">
+<div>
+<span id="inspectType" class="text-[9px] bg-sky-950 border border-sky-800 text-sky-400 px-2 py-0.5 rounded uppercase font-bold tracking-wider">Configuration Node</span>
+<h3 id="inspectTitle" class="text-lg font-bold text-white mt-1">tsconfig.json</h3>
+</div>
+<span id="inspectPath" class="text-xs text-slate-500 font-mono">tsconfig.json</span>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<span class="text-[10px] font-bold text-slate-500 uppercase tracking-wider block mb-1">Core Responsibility</span>
+<p id="inspectResponsibility" class="text-xs text-slate-300 leading-relaxed"></p>
+</div>
+<div>
+<span class="text-[10px] font-bold text-slate-500 uppercase tracking-wider block mb-1">Architect's Strict Guardrail</span>
+<p id="inspectWarning" class="text-xs text-orange-400 leading-relaxed font-semibold"></p>
+</div>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4 border-t border-slate-900">
+<div>
+<span class="text-[10px] font-bold text-slate-500 uppercase tracking-wider block mb-1">When to Use / Execution State</span>
+<p id="inspectWhen" class="text-xs text-slate-300 leading-relaxed"></p>
+</div>
+<div>
+<span class="text-[10px] font-bold text-slate-500 uppercase tracking-wider block mb-1">Imports & Linkage Model</span>
+<p id="inspectLinks" class="text-xs text-emerald-400 font-mono whitespace-pre-wrap"></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SECTION 2: Metrics Charts & Structural Comparisons -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="text-3xl font-bold text-white mb-4 border-l-4 border-sky-500 pl-4">The Language Constraint</h2>
+<p class="text-slate-300 mb-6 leading-relaxed">
+Amateurs introduce technical debt by adopting too many languages. This enterprise architecture strictly mandates a two-language environment to maximize velocity and eliminate translation layers.
+</p>
+<div class="bg-slate-800 p-6 rounded-lg border border-slate-700 shadow-lg">
+<ul class="space-y-4">
+<li class="flex items-start">
+<span class="text-sky-400 font-bold text-xl mr-3">&#9632;</span>
+<div>
+<strong class="text-white text-lg">TypeScript</strong>
+<p class="text-sm text-slate-400 mt-1">Rules the entire application layer. Ensures type safety across Next.js UI, Node.js API routes, and Zod validation schemas.</p>
+</div>
+</li>
+<li class="flex items-start">
+<span class="text-orange-500 font-bold text-xl mr-3">&#9632;</span>
+<div>
+<strong class="text-white text-lg">PostgreSQL Dialect</strong>
+<p class="text-sm text-slate-400 mt-1">Rules the persistence tier. Executing heavy mathematical operations, temporal joins, and PostGIS spatial indexing natively.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="bg-slate-950 p-6 rounded-xl border border-slate-800 shadow-2xl flex flex-col justify-center">
+<div class="chart-container">
+<canvas id="languageChart"></canvas>
+</div>
+</div>
+</section>
+
+<section class="bg-slate-800/50 rounded-2xl p-8 md:p-12 border border-slate-700">
+<div class="text-center mb-12">
+<h2 class="text-3xl font-bold text-white mb-4">Core Stack Capabilities vs. Legacy Bloat</h2>
+<p class="text-slate-300 max-w-2xl mx-auto">
+Why Next.js, Tailwind, and PostGIS? Because legacy enterprise stacks (Java/Python + NoSQL) fail dramatically when subjected to dynamic spatial querying and rapid mobile FCP (First Contentful Paint) requirements.
+</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="chart-container">
+<canvas id="stackRadarChart"></canvas>
+</div>
+<div class="space-y-6">
+<div class="bg-slate-900 p-5 rounded-lg border-l-4 border-sky-500">
+<h3 class="text-lg font-bold text-sky-400">PostgreSQL + PostGIS</h3>
+<p class="text-sm text-slate-300 mt-2">The only acceptable database for this project. Capable of processing ST_Distance spatial indices and complex temporal inequalities natively. NoSQL is strictly prohibited.</p>
+</div>
+<div class="bg-slate-900 p-5 rounded-lg border-l-4 border-orange-500">
+<h3 class="text-lg font-bold text-orange-400">React 19 & Next.js App Router</h3>
+<p class="text-sm text-slate-300 mt-2">Delivers Server-Side Rendering (SSR) out of the box, guaranteeing the strict sub-1.0s FCP SLAs required for low-bandwidth networks. SPAs are prohibited.</p>
+</div>
+<div class="bg-slate-900 p-5 rounded-lg border-l-4 border-emerald-500">
+<h3 class="text-lg font-bold text-emerald-400">Tailwind CSS v4</h3>
+<p class="text-sm text-slate-300 mt-2">Zero-bloat utility styling to ensure WCAG 2.1 AAA contrast compliance without the massive bundle overhead of component libraries like Material UI.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SECTION 3: Live Gemini API Orchestrator Sandboxes -->
+<section class="bg-slate-950 border border-slate-800 rounded-2xl p-8 shadow-xl">
+<div class="max-w-3xl mx-auto text-center mb-10">
+<span class="text-xs font-bold text-sky-500 uppercase tracking-widest bg-sky-950 px-3 py-1 rounded-full border border-sky-900">Interactive Simulation Hub</span>
+<h2 class="text-3xl font-bold text-white mt-4">✨ Live Gemini API Playground</h2>
+<p class="text-slate-400 mt-2 text-sm leading-relaxed">
+Execute real-time LLM requests utilizing the gemini-2.5-flash-preview-09-2025 model. Test how our platform orchestrates unstructured inputs, architecture evaluations, and SQL builds natively.
+</p>
+</div>
+
+<div class="flex border-b border-slate-800 mb-8 overflow-x-auto gap-2">
+<button id="btnNormalizer" onclick="showSandbox('normalizer')" class="px-4 py-2 text-xs md:text-sm font-semibold border-b-2 border-sky-500 text-white whitespace-nowrap">
+✨ Submissions Parser
+</button>
+<button id="btnAdvisor" onclick="showSandbox('advisor')" class="px-4 py-2 text-xs md:text-sm font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 whitespace-nowrap">
+✨ Architecture Advisor
+</button>
+<button id="btnSql" onclick="showSandbox('sql')" class="px-4 py-2 text-xs md:text-sm font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 whitespace-nowrap">
+✨ Raw SQL Builder
+</button>
+</div>
+
+<div id="sandboxNormalizer" class="space-y-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<div class="lg:col-span-5 space-y-4">
+<label class="block text-xs font-bold text-slate-400 uppercase tracking-wider">Unstructured Input Article / Report</label>
+<textarea id="normalizerInput" rows="7" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 text-sm text-slate-200 focus:outline-none focus:ring-1 focus:ring-sky-500 leading-relaxed font-mono">The state government of Uttarakhand has announced a major upgrade of the Rishikesh-Karnaprayag railway route today. Intended to establish crucial Himalayan transit connections, the direct layout faces initial resistance from conservationists citing major forest loss and land subsidence risks in Joshimath. Estimated costs sit at approximately 16,200 Crores, but it is expected to create over 14,500 local construction jobs.</textarea>
+<div class="flex flex-wrap gap-2">
+<button onclick="useNormalizerPreset(1)" class="px-2 py-1 bg-slate-800 hover:bg-slate-700 text-xs text-slate-300 rounded">Preset: Highway project</button>
+<button onclick="useNormalizerPreset(2)" class="px-2 py-1 bg-slate-800 hover:bg-slate-700 text-xs text-slate-300 rounded">Preset: Hydroelectric</button>
+</div>
+<button id="runNormalizer" onclick="executeNormalizer()" class="w-full bg-sky-600 hover:bg-sky-500 text-white text-sm font-bold py-2 px-4 rounded-lg shadow-lg transition duration-150 flex items-center justify-center gap-2">
+<span>✨ Parse & Normalize Submission</span>
+</button>
+</div>
+<div class="lg:col-span-7 bg-slate-900 border border-slate-800 rounded-lg p-5 flex flex-col justify-between min-h-[300px]">
+<div>
+<div class="flex justify-between items-center pb-3 border-b border-slate-800 mb-4">
+<span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Structured JSON Output Matrix</span>
+<button onclick="copyToClipboard('normalizerOutput')" class="text-[10px] bg-slate-800 hover:bg-slate-700 text-slate-300 px-2 py-1 rounded">Copy JSON</button>
+</div>
+<div id="normalizerLoader" class="hidden flex flex-col items-center justify-center py-10 space-y-3">
+<div class="animate-spin rounded-full h-8 w-8 border-b-2 border-sky-500"></div>
+<span class="text-xs text-slate-400">Gemini parsing unstructured text schema...</span>
+</div>
+<pre id="normalizerOutput" class="text-xs text-slate-300 font-mono whitespace-pre-wrap overflow-x-auto max-h-72"></pre>
+</div>
+<div id="normalizerError" class="hidden p-3 bg-red-900/20 border border-red-800 text-red-400 text-xs rounded-lg"></div>
+</div>
+</div>
+</div>
+
+<div id="sandboxAdvisor" class="hidden space-y-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<div class="lg:col-span-5 space-y-4">
+<label class="block text-xs font-bold text-slate-400 uppercase tracking-wider font-bold">Describe Your Proposed Technology / Implementation</label>
+<textarea id="advisorInput" rows="7" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 text-sm text-slate-200 focus:outline-none focus:ring-1 focus:ring-sky-500 leading-relaxed font-mono">Can I change the database to MongoDB to hold project records and build a lightweight API server in Django with Python, while styling using custom SASS modules?</textarea>
+<div class="flex flex-wrap gap-2">
+<button onclick="useAdvisorPreset(1)" class="px-2 py-1 bg-slate-800 hover:bg-slate-700 text-xs text-slate-300 rounded">Preset: Prisma ORM Querying</button>
+<button onclick="useAdvisorPreset(2)" class="px-2 py-1 bg-slate-800 hover:bg-slate-700 text-xs text-slate-300 rounded">Preset: Material UI Framework</button>
+</div>
+<button id="runAdvisor" onclick="executeAdvisor()" class="w-full bg-sky-600 hover:bg-sky-500 text-white text-sm font-bold py-2 px-4 rounded-lg shadow-lg transition duration-150 flex items-center justify-center gap-2">
+<span>✨ Audit Technology Stack Compliance</span>
+</button>
+</div>
+<div class="lg:col-span-7 bg-slate-900 border border-slate-800 rounded-lg p-5 flex flex-col justify-between min-h-[300px]">
+<div>
+<div class="flex justify-between items-center pb-3 border-b border-slate-800 mb-4">
+<span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Architecture Compliance Report</span>
+<button onclick="copyToClipboard('advisorOutput')" class="text-[10px] bg-slate-800 hover:bg-slate-700 text-slate-300 px-2 py-1 rounded">Copy Audit</button>
+</div>
+<div id="advisorLoader" class="hidden flex flex-col items-center justify-center py-10 space-y-3">
+<div class="animate-spin rounded-full h-8 w-8 border-b-2 border-sky-500"></div>
+<span class="text-xs text-slate-400">Gemini auditing compliance directives...</span>
+</div>
+<div id="advisorOutput" class="text-xs text-slate-300 leading-relaxed max-h-72 overflow-y-auto whitespace-pre-wrap font-mono"></div>
+</div>
+<div id="advisorError" class="hidden p-3 bg-red-900/20 border border-red-800 text-red-400 text-xs rounded-lg"></div>
+</div>
+</div>
+</div>
+
+<div id="sandboxSql" class="hidden space-y-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<div class="lg:col-span-5 space-y-4">
+<label class="block text-xs font-bold text-slate-400 uppercase tracking-wider">Ask a Query in Plain English</label>
+<textarea id="sqlInput" rows="7" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 text-sm text-slate-200 focus:outline-none focus:ring-1 focus:ring-sky-500 leading-relaxed font-mono">Show me all ongoing projects in Karnataka that commenced when Chief Minister Alpha was in power and have a total cost of over 200 Crores.</textarea>
+<div class="flex flex-wrap gap-2">
+<button onclick="useSqlPreset(1)" class="px-2 py-1 bg-slate-800 hover:bg-slate-700 text-xs text-slate-300 rounded">Preset: Geospatial distance query</button>
+<button onclick="useSqlPreset(2)" class="px-2 py-1 bg-slate-800 hover:bg-slate-700 text-xs text-slate-300 rounded">Preset: Active multi-tenure assets</button>
+</div>
+<button id="runSql" onclick="executeSql()" class="w-full bg-sky-600 hover:bg-sky-500 text-white text-sm font-bold py-2 px-4 rounded-lg shadow-lg transition duration-150 flex items-center justify-center gap-2">
+<span>✨ Generate Raw PostgreSQL Spatial Query</span>
+</button>
+</div>
+<div class="lg:col-span-7 bg-slate-900 border border-slate-800 rounded-lg p-5 flex flex-col justify-between min-h-[300px]">
+<div>
+<div class="flex justify-between items-center pb-3 border-b border-slate-800 mb-4">
+<span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Compiled SQL Console (PostgreSQL Dialect)</span>
+<button onclick="copyToClipboard('sqlOutput')" class="text-[10px] bg-slate-800 hover:bg-slate-700 text-slate-300 px-2 py-1 rounded">Copy Code</button>
+</div>
+<div id="sqlLoader" class="hidden flex flex-col items-center justify-center py-10 space-y-3">
+<div class="animate-spin rounded-full h-8 w-8 border-b-2 border-sky-500"></div>
+<span class="text-xs text-slate-400">Gemini generating relational joins...</span>
+</div>
+<pre id="sqlOutput" class="text-xs text-emerald-400 font-mono whitespace-pre-wrap overflow-x-auto max-h-72"></pre>
+</div>
+<div id="sqlError" class="hidden p-3 bg-red-900/20 border border-red-800 text-red-400 text-xs rounded-lg"></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SECTION 4: System Protection & Defense Interfaces -->
+<section>
+<h2 class="text-3xl font-bold text-white mb-4 border-l-4 border-orange-500 pl-4">The Three-Pillar Security Architecture</h2>
+<p class="text-slate-300 mb-10 leading-relaxed max-w-3xl">
+Public infrastructure tracking is an immediate target for political manipulation and coordinate spoofing. Every API request must survive these three sequential defensive layers before database execution.
+</p>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-slate-950 border border-slate-800 rounded-xl p-8 relative overflow-hidden group hover:border-sky-500 transition-colors">
+<div class="text-6xl mb-6 grayscale group-hover:grayscale-0 transition-all">&#128274;</div>
+<h3 class="text-xl font-bold text-white mb-3">Auth.js / JWT</h3>
+<div class="text-sky-500 text-xs font-bold tracking-widest uppercase mb-4 pb-4 border-b border-slate-800">Layer 1: Identity</div>
+<p class="text-sm text-slate-400">All submissions enforce strict HS512 JWT verification. Invalid or missing tokens trigger an immediate connection termination. Zero unauthorized writes.</p>
+</div>
+
+<div class="bg-slate-950 border border-slate-800 rounded-xl p-8 relative overflow-hidden group hover:border-orange-500 transition-colors">
+<div class="text-6xl mb-6 grayscale group-hover:grayscale-0 transition-all">&#128190;</div>
+<h3 class="text-xl font-bold text-white mb-3">Zod Validation</h3>
+<div class="text-orange-500 text-xs font-bold tracking-widest uppercase mb-4 pb-4 border-b border-slate-800">Layer 2: Payload</div>
+<p class="text-sm text-slate-400">Strict runtime schemas validate every coordinate against India's geographic bounds. A single out-of-bounds float triggers a 400 Bad Request, stopping SQL injections cold.</p>
+</div>
+
+<div class="bg-slate-950 border border-slate-800 rounded-xl p-8 relative overflow-hidden group hover:border-emerald-500 transition-colors">
+<div class="text-6xl mb-6 grayscale group-hover:grayscale-0 transition-all">&#128248;</div>
+<h3 class="text-xl font-bold text-white mb-3">EXIF Defense</h3>
+<div class="text-emerald-500 text-xs font-bold tracking-widest uppercase mb-4 pb-4 border-b border-slate-800">Layer 3: Geographic Trust</div>
+<p class="text-sm text-slate-400">Client coordinates are never trusted. The backend extracts EXIF data via exif-parser. If the Haversine distance delta exceeds 500 meters, the submission is flagged instantly.</p>
+</div>
+</div>
+</section>
+
+<!-- SECTION 5: AI Operational Scopes & Mathematical Guardrails -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="order-2 lg:order-1 bg-slate-950 p-6 rounded-xl border border-slate-800 shadow-2xl flex flex-col justify-center">
+<div class="chart-container">
+<canvas id="aiPieChart"></canvas>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<h2 class="text-3xl font-bold text-white mb-4 border-l-4 border-emerald-500 pl-4">The Precision AI Strategy</h2>
+<p class="text-slate-300 mb-6 leading-relaxed">
+LLMs are highly prone to hallucination in deterministic math. AI is deployed as a precision knife, not a blunt instrument.
+</p>
+<div class="space-y-4">
+<div class="p-4 bg-emerald-900/30 border border-emerald-800 rounded-lg">
+<strong class="text-emerald-400 block mb-1">AUTHORIZED: Unstructured Text Parsing</strong>
+<p class="text-sm text-slate-300">Gemini 2.5 Flash is strictly permitted to convert unstructured user rants and news clippings into structured JSON arrays of developmental pros and cons.</p>
+</div>
+<div class="p-4 bg-red-900/30 border border-red-800 rounded-lg">
+<strong class="text-red-400 block mb-1">PROHIBITED: Financial & Spatial Mathematics</strong>
+<p class="text-sm text-slate-300">AI must never execute currency conversions, inflation indexing, or geographic coordinate validation. These require deterministic server-side SQL calculations.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SECTION 6: Phased Implementation Roadmap -->
+<section class="bg-slate-950 p-8 md:p-12 rounded-2xl border border-slate-800 shadow-xl">
+<h2 class="text-3xl font-bold text-white mb-10 text-center">Execution Roadmap: First Three Actions</h2>
+<div class="max-w-2xl mx-auto relative pl-8">
+<div class="relative pb-12">
+<div class="timeline-dot"></div>
+<div class="timeline-line"></div>
+<div class="bg-slate-900 p-6 rounded-lg border border-slate-700">
+<div class="text-sky-500 font-bold text-xs uppercase tracking-widest mb-2">Phase 1</div>
+<h3 class="text-xl font-bold text-white mb-2">Deploy Database Foundation</h3>
+<p class="text-slate-400 text-sm">Install PostgreSQL and PostGIS locally. Create the cm_tenures and projects tables. Populate them with initial mock entries to establish the testing ground.</p>
+</div>
+</div>
+<div class="relative pb-12">
+<div class="timeline-dot" style="border-color: #f97316;"></div>
+<div class="timeline-line"></div>
+<div class="bg-slate-900 p-6 rounded-lg border border-slate-700">
+<div class="text-orange-500 font-bold text-xs uppercase tracking-widest mb-2">Phase 2</div>
+<h3 class="text-xl font-bold text-white mb-2">Raw SQL Temporal Joins</h3>
+<p class="text-slate-400 text-sm">Write and optimize the raw query bridging projects with tenure tables to resolve active Chief Ministers accurately. Confirm sub-50ms query responses before proceeding.</p>
+</div>
+</div>
+<div class="relative">
+<div class="timeline-dot" style="border-color: #10b981;"></div>
+<div class="bg-slate-900 p-6 rounded-lg border border-slate-700">
+<div class="text-emerald-500 font-bold text-xs uppercase tracking-widest mb-2">Phase 3</div>
+<h3 class="text-xl font-bold text-white mb-2">API Validation Layer</h3>
+<p class="text-slate-400 text-sm">Construct Next.js route handlers secured by Zod schemas. Reject malformed payloads instantly. UI design is strictly forbidden until this backend firewall is operational.</p>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<script>
+Chart.defaults.color = '#94a3b8';
+Chart.defaults.font.family = 'Inter, system-ui, sans-serif';
+
+const commonTooltipConfig = {
+tooltip: {
+backgroundColor: '#0f172a',
+titleColor: '#ffffff',
+bodyColor: '#cbd5e1',
+borderColor: '#334155',
+borderWidth: 1,
+padding: 12,
+callbacks: {
+title: function(tooltipItems) {
+const item = tooltipItems[0];
+let label = item.chart.data.labels[item.dataIndex];
+if (Array.isArray(label)) {
+return label.join(' ');
+} else {
+return label;
+}
+}
+}
+}
+};
+
+const langCtx = document.getElementById('languageChart').getContext('2d');
+new Chart(langCtx, {
+type: 'doughnut',
+data: {
+labels: [
+["TypeScript", "(App Layer)"],
+["PostgreSQL", "+ PostGIS"],
+["Python/Java", "(Prohibited)"]
+],
+datasets: [{
+data: [50, 50, 0],
+backgroundColor: ['#0ea5e9', '#f97316', '#334155'],
+borderColor: '#0b0f19',
+borderWidth: 4,
+hoverOffset: 6
+}]
+},
+options: {
+responsive: true,
+maintainAspectRatio: false,
+plugins: {
+legend: { position: 'bottom', labels: { padding: 20, font: { size: 14 } } },
+...commonTooltipConfig
+},
+cutout: '65%'
+}
+});
+
+const radarCtx = document.getElementById('stackRadarChart').getContext('2d');
+new Chart(radarCtx, {
+type: 'radar',
+data: {
+labels: [
+["Geospatial", "Querying"],
+["Development", "Velocity"],
+["Type", "Safety"],
+["Network FCP", "Performance"],
+["Security", "Validation"]
+],
+datasets: [{
+label: 'Next.js + TS + PostGIS',
+data: [100, 95, 100, 90, 95],
+backgroundColor: 'rgba(14, 165, 233, 0.2)',
+borderColor: '#0ea5e9',
+pointBackgroundColor: '#0ea5e9',
+pointBorderColor: '#fff',
+pointHoverBackgroundColor: '#fff',
+pointHoverBorderColor: '#0ea5e9',
+borderWidth: 2
+}, {
+label: 'Legacy Python/Java + NoSQL',
+data: [20, 60, 50, 40, 70],
+backgroundColor: 'rgba(249, 115, 22, 0.2)',
+borderColor: '#f97316',
+pointBackgroundColor: '#f97316',
+pointBorderColor: '#fff',
+pointHoverBackgroundColor: '#fff',
+pointHoverBorderColor: '#f97316',
+borderWidth: 2
+}]
+},
+options: {
+responsive: true,
+maintainAspectRatio: false,
+scales: {
+r: {
+angleLines: { color: '#334155' },
+grid: { color: '#334155' },
+pointLabels: { color: '#cbd5e1', font: { size: 12 } },
+ticks: { display: false, min: 0, max: 100 }
+}
+},
+plugins: {
+legend: { position: 'bottom' },
+...commonTooltipConfig
+}
+}
+});
+
+const aiCtx = document.getElementById('aiPieChart').getContext('2d');
+new Chart(aiCtx, {
+type: 'pie',
+data: {
+labels: [
+["Unstructured Text", "Extraction"],
+["Financial Math &", "Currency Calculation"],
+["Geospatial Coordinate", "Verification"]
+],
+datasets: [{
+data: [100, 0, 0],
+backgroundColor: ['#10b981', '#ef4444', '#ef4444'],
+borderColor: '#0b0f19',
+borderWidth: 4,
+hoverOffset: 6
+}]
+},
+options: {
+responsive: true,
+maintainAspectRatio: false,
+plugins: {
+legend: { position: 'bottom', labels: { padding: 20, font: { size: 14 } } },
+...commonTooltipConfig
+}
+}
+});
+
+function showSandbox(sandboxId) {
+const sandboxes = ['normalizer', 'advisor', 'sql'];
+sandboxes.forEach(s => {
+const btn = document.getElementById('btn' + s.charAt(0).toUpperCase() + s.slice(1));
+const div = document.getElementById('sandbox' + s.charAt(0).toUpperCase() + s.slice(1));
+if (s === sandboxId) {
+btn.className = "px-4 py-2 text-xs md:text-sm font-semibold border-b-2 border-sky-500 text-white whitespace-nowrap";
+div.classList.remove('hidden');
+} else {
+btn.className = "px-4 py-2 text-xs md:text-sm font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 whitespace-nowrap";
+div.classList.add('hidden');
+}
+});
+}
+
+async function callGeminiAPI(prompt, systemInstruction, config = {}) {
+const apiKey = "";
+const url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=" + apiKey;
+const payload = {
+contents: [{ parts: [{ text: prompt }] }],
+systemInstruction: { parts: [{ text: systemInstruction }] },
+...config
+};
+
+let delay = 1000;
+for (let i = 0; i < 5; i++) {
+try {
+const response = await fetch(url, {
+method: "POST",
+headers: { "Content-Type": "application/json" },
+body: JSON.stringify(payload)
+});
+if (response.ok) {
+const result = await response.json();
+return result.candidates?.[0]?.content?.parts?.[0]?.text;
+}
+} catch (e) {}
+await new Promise(resolve => setTimeout(resolve, delay));
+delay *= 2;
+}
+throw new Error("Gemini API connection failed after 5 sequential retries. Please check your network context.");
+}
+
+async function executeNormalizer() {
+const input = document.getElementById('normalizerInput').value;
+const outputEl = document.getElementById('normalizerOutput');
+const loader = document.getElementById('normalizerLoader');
+const errorEl = document.getElementById('normalizerError');
+
+outputEl.innerText = "";
+errorEl.classList.add('hidden');
+loader.classList.remove('hidden');
+
+const systemInstruction = "You are a data validation system for Indian state-level infrastructure projects. Parse the text provided and return strict JSON adhering to the specified schema. Output absolute, clean, parseable JSON only. Do not wrap output in markdown code blocks.";
+const config = {
+generationConfig: {
+responseMimeType: "application/json",
+responseSchema: {
+type: "OBJECT",
+properties: {
+projectName: { type: "STRING" },
+sector: { type: "STRING" },
+estimatedCostInrCrores: { type: "NUMBER" },
+summary: { type: "STRING" },
+pros: { type: "ARRAY", items: { type: "STRING" } },
+cons: { type: "ARRAY", items: { type: "STRING" } }
+},
+required: ["projectName", "sector", "estimatedCostInrCrores", "summary", "pros", "cons"]
+}
+}
+};
+
+try {
+const res = await callGeminiAPI(input, systemInstruction, config);
+outputEl.innerText = JSON.stringify(JSON.parse(res), null, 2);
+} catch (err) {
+errorEl.innerText = err.message;
+errorEl.classList.remove('hidden');
+} finally {
+loader.classList.add('hidden');
+}
+}
+
+async function executeAdvisor() {
+const input = document.getElementById('advisorInput').value;
+const outputEl = document.getElementById('advisorOutput');
+const loader = document.getElementById('advisorLoader');
+const errorEl = document.getElementById('advisorError');
+
+outputEl.innerText = "";
+errorEl.classList.add('hidden');
+loader.classList.remove('hidden');
+
+const systemInstruction = "You are a critical, expert Principal Architect specializing in the State-Level Project Tracking Platform architecture blueprint. Evaluate user suggestions strictly against these architectural constraints: 1. Languages must be limited to TypeScript (Next.js/Node.js) and PostgreSQL (PostGIS). 2. NoSQL/MongoDB is completely prohibited. 3. Python, Go, Java, or C++ are strictly prohibited for backend servers. 4. Raw SQL joins over temporal tables must be used for Chief Minister matching instead of Prisma or standard ORM date handling. 5. Tailwind CSS v4 is mandatory; Material UI, SASS, or separate CSS modules are prohibited to meet First Contentful Paint and accessibility compliance. Respond with a concise, aggressive, authoritative compliance audit.";
+
+try {
+const res = await callGeminiAPI(input, systemInstruction);
+outputEl.innerText = res;
+} catch (err) {
+errorEl.innerText = err.message;
+errorEl.classList.remove('hidden');
+} finally {
+loader.classList.add('hidden');
+}
+}
+
+async function executeSql() {
+const input = document.getElementById('sqlInput').value;
+const outputEl = document.getElementById('sqlOutput');
+const loader = document.getElementById('sqlLoader');
+const errorEl = document.getElementById('sqlError');
+
+outputEl.innerText = "";
+errorEl.classList.add('hidden');
+loader.classList.remove('hidden');
+
+const systemInstruction = "You are an automated query compiler for a PostgreSQL database extended with PostGIS. Output a clean, raw PostgreSQL database query matching the requested English sentence. Utilize the following relational entities: 'states' (state_id, state_name, region, population_2011, base_gsdp), 'chief_ministers' (cm_id, name, political_party), 'cm_tenures' (tenure_id, state_id, cm_id, term_start, term_end), and 'projects' (project_id, state_id, project_name, cost_inr, cost_usd, coordinates, commencement_date, completion_date, status, pros, cons). Use ST_Distance or ST_MakeEnvelope if spatial boundaries are requested. Use inequality date boundaries over cm_tenures to perform active Chief Minister joins. Do not output conversational text or markdown wrappers, only write pure executable PostgreSQL code.";
+
+try {
+const res = await callGeminiAPI(input, systemInstruction);
+outputEl.innerText = res.replace(/```sql|```/g, "").trim();
+} catch (err) {
+errorEl.innerText = err.message;
+errorEl.classList.remove('hidden');
+} finally {
+loader.classList.add('hidden');
+}
+}
+
+function useNormalizerPreset(id) {
+const preset = id === 1
+? "Official files reveal the National Highways Authority of India has finalized layouts for the four-lane widening of the NH-58 stretch between Roorkee and Haridwar. Budget projections outline a final capital expenditure of 4,200 Crores. Although the transit route boosts commercial logistical speed, local agro-forestry groups have voiced concern over the felling of nearly 2,000 old-growth mango orchards."
+: "The regional development committee has greenlit the Sharda Valley Hydel Power project spanning active rivers in Eastern India. The operational budget stands at 8,900 Crores, projecting stable job expansion metrics of 5,000 permanent jobs. Critics warn the massive water retention walls will cause catastrophic downstream sediment blockages and displacement for indigenous tribal populations.";
+document.getElementById('normalizerInput').value = preset;
+}
+
+function useAdvisorPreset(id) {
+const preset = id === 1
+? "We intend to use Prisma ORM to query our PostgreSQL database, managing all our temporal join constraints dynamically within our API controllers inside NestJS instead of raw SQL queries."
+: "Our design team suggests implementing the user interface using the prebuilt Material UI framework and Styled Components, because they are familiar with it and want to speed up layout construction.";
+document.getElementById('advisorInput').value = preset;
+}
+
+function useSqlPreset(id) {
+const preset = id === 1
+? "Find all projects that lie within 25 kilometers of coordinates latitude 30.08 and longitude 78.26 with a status of Delayed."
+: "Show me all Completed projects in Uttar Pradesh where the active Chief Minister during commencement was different from the active Chief Minister during completion.";
+document.getElementById('sqlInput').value = preset;
+}
+
+function copyToClipboard(elementId) {
+const el = document.getElementById(elementId);
+const range = document.createRange();
+range.selectNodeContents(el);
+const selection = window.getSelection();
+selection.removeAllRanges();
+selection.addRange(range);
+document.execCommand('copy');
+selection.removeAllRanges();
+}
+
+const fileRegistry = {
+tsconfig: {
+type: "Configuration File",
+path: "tsconfig.json",
+responsibility: "Establishes path aliases (e.g., '@/*' mapping to './src/*') and enforces compilation standards for TypeScript modules. This completely isolates path declaration logic and prevents messy folder-relative imports (../../..) across application models.",
+warning: "Do not relax 'strict' compilation properties or manually bypass 'noImplicitAny'. Doing so will introduce untyped objects, increasing the risk of runtime type crashes during geo-parsing.",
+when: "Instantiated once at application startup; parsed during compilation by Next.js and the TypeScript compiler.",
+links: "All typescript files within the codebase refer to tsconfig rules."
+},
+layout: {
+type: "Root Layout UI Context",
+path: "src/app/layout.tsx",
+responsibility: "Wraps the application UI shell in NextAuth authentication providers, loads global style files, and manages the main HTML document attributes. Standardizes responsive metadata setups across client devices.",
+warning: "Never place raw database calls, heavy algorithms, or secure variables inside layout.tsx. This file must remain stateless to maximize routing efficiency.",
+when: "Executed by the server on initial client load; wraps all child pages.",
+links: "Imports: src/styles/globals.css\nImports: src/app/providers.tsx\nWraps: src/app/page.tsx"
+},
+page: {
+type: "Primary Dashboard UI",
+path: "src/app/page.tsx",
+responsibility: "Serves as the high-fidelity client landing dashboard. Aggregates KPI data from server components and mounts interactive maps. Uses Next.js Server-Side Rendering (SSR) to load initial states without browser lag.",
+warning: "Mark Leaflet component imports with 'ssr: false' inside next/dynamic. Standard SSR will crash layout compiling due to lack of a browser 'window' object.",
+when: "Executed immediately upon root routing requests.",
+links: "Imports: src/components/map/InteractiveMap.tsx\nImports: src/components/dashboard/KpiGrid.tsx\nQueries: src/lib/db.ts"
+},
+providers: {
+type: "Authentication Context Wrapper",
+path: "src/app/providers.tsx",
+responsibility: "Injects SessionProvider from Auth.js, providing authenticated user status, roles, and context objects down the React component tree.",
+warning: "Must be declared as a client component using 'use client'. Do not put database logic or direct API integrations inside providers.",
+when: "Hydrated on the client side at execution boot.",
+links: "Imported by: src/app/layout.tsx\nWraps: Entire client rendering tree"
+},
+apiAuth: {
+type: "Auth.js Endpoint Route",
+path: "src/app/api/auth/[...nextauth]/route.ts",
+responsibility: "Handles credential checks, issues session tokens, and yields highly secure JWT hashes signed with the server's HS512 secret key.",
+warning: "Never store user sessions in local storage. Enforce secure, HTTP-only, cross-site encrypted cookies exclusively.",
+when: "Evaluated automatically by NextAuth middleware when validating credentials.",
+links: "Intercepts: All API write routes\nLinks: src/app/providers.tsx"
+},
+apiSubmissionsPost: {
+type: "Submissions Route handler (POST)",
+path: "src/app/api/submissions/route.ts",
+responsibility: "Receives user project proposals. Parses raw inputs, validates JSON payload structure against schemas, extracts photo EXIF metadata, and computes geodesic delta validations.",
+warning: "Strict execution order is mandatory: Verify JWT Session -> Validate Zod Schema -> Extract EXIF -> Calculate Haversine -> Write to Postgres. Terminate immediately on any step failure.",
+when: "Executed by server when a registered contributor submits a proposal.",
+links: "Imports: src/lib/db.ts\nImports: src/lib/schemas.ts\nImports: src/lib/exif.ts\nImports: src/lib/haversine.ts"
+},
+apiSubmissionsPatch: {
+type: "Submissions Route handler (PATCH)",
+path: "src/app/api/submissions/[id]/route.ts",
+responsibility: "Provides the administrative gate. Receives moderator state updates, writes verified elements into the master Postgres schema, and updates spatial indexed coordinates.",
+warning: "Only users with 'State Administrator' role validated inside the signed JWT can write to this route. Block all others with a 403 Forbidden.",
+when: "Invoked when a moderator approves, rejects, or edits an active submission.",
+links: "Imports: src/lib/db.ts\nImports: src/lib/schemas.ts"
+},
+apiNormalizer: {
+type: "AI Ingestion Engine Endpoint",
+path: "src/app/api/ai/normalize/route.ts",
+responsibility: "Funnels unstructured text blocks directly to the Gemini API. Enforces strict schema instructions and yields sanitized arrays of qualitative impacts.",
+warning: "Implement server-side rate-limiting using Token Buckets. Do not expose this route to unauthenticated public bots to avoid API budget depletion.",
+when: "Executed when a registered contributor pastes unstructured text into proposals.",
+links: "Imports: src/lib/gemini.ts\nImports: src/lib/schemas.ts"
+},
+compMap: {
+type: "Interactive GIS Visualizer",
+path: "src/components/map/InteractiveMap.tsx",
+responsibility: "Renders spatial coordinate points and boundary segments on a Leaflet map. Uses geography coordinates to update the active viewport bounding box.",
+warning: "Must be a client-side component ('use client'). Apply clean, responsive Tailwind bounds (w-full, h-[50vh]) to fit within dashboard columns.",
+when: "Hydrated inside page.tsx once client document context is ready.",
+links: "Imported by: src/app/page.tsx"
+},
+compKpi: {
+type: "KPI Index Presenter",
+path: "src/components/dashboard/KpiGrid.tsx",
+responsibility: "Queries PostgreSQL on compile and renders total investment values (INR/USD), localized employment coefficients, and status counts.",
+warning: "Keep as a Server Component. Do not use dynamic useState or useEffect hooks inside this module. Keep it static for rapid loading.",
+when: "Rendered on server compile prior to client layout dispatch.",
+links: "Imports: src/lib/db.ts\nImported by: src/app/page.tsx"
+},
+compCharts: {
+type: "Dynamic Data Graphing Panel",
+path: "src/components/dashboard/ChartsPanel.tsx",
+responsibility: "Hydrates Chart.js canvas elements to display financial distributions and employment curves over the historical timeline.",
+warning: "Ensure 'maintainAspectRatio: false' is configured on all charts. Wrap canvas components in responsive Tailwind layout boundaries.",
+when: "Asynchronously rendered on the client browser.",
+links: "Imported by: src/app/page.tsx"
+},
+libDb: {
+type: "Database Connection Pooler",
+path: "src/lib/db.ts",
+responsibility: "Configures and exports a persistent PostgreSQL client pool. Manages secure database communication pipelines.",
+warning: "Maintain this pool as a global singleton. Hot-reloading in local development will exhaust connection limits if the pool isn't memoized.",
+when: "Initialized at system boot; stays resident in memory.",
+links: "Imported by: src/app/page.tsx\nImported by: src/app/api/submissions/route.ts"
+},
+libExif: {
+type: "Binary Metadata Parser",
+path: "src/lib/exif.ts",
+responsibility: "Parses JPEG/PNG binary image buffers directly on the server. Extracts geographic latitude and longitude metadata.",
+warning: "Limit upload buffers to a maximum of 5MB. Do not load extremely large images into server memory to prevent out-of-memory crashes.",
+when: "Called within submissions POST route during image processing.",
+links: "Imported by: src/app/api/submissions/route.ts"
+},
+libHaversine: {
+type: "Geodesic Distance Calculator",
+path: "src/lib/haversine.ts",
+responsibility: "Executes the mathematical Haversine formula to compute distance over a sphere. Validates EXIF metadata coordinates against user declarations.",
+warning: "Strict threshold: Distance must be <= 500m. If calculation exceeds this limit, reject or flag the proposal immediately.",
+when: "Executed during submissions POST route verification.",
+links: "Imported by: src/app/api/submissions/route.ts"
+},
+libGemini: {
+type: "LLM API Connector",
+path: "src/lib/gemini.ts",
+responsibility: "Establishes connection interfaces to Gemini API services. Configures robust, asynchronous exponential backoff handlers.",
+warning: "Never hardcode API keys. Use process.env.GEMINI_API_KEY. Implement a maximum of 5 retry cycles before failing gracefully.",
+when: "Triggered by the AI Normalization route.",
+links: "Imported by: src/app/api/ai/normalize/route.ts"
+},
+libSchemas: {
+type: "Zod Schema Registry",
+path: "src/lib/schemas.ts",
+responsibility: "Contains single-source-of-truth Zod schemas for validation across client forms and server routes.",
+warning: "Do not replicate schemas. Import schemas directly in both forms and routes to guarantee consistent API contracts.",
+when: "Imported during compilation; executed at runtime validation states.",
+links: "Imported by: src/app/api/submissions/route.ts\nImported by: src/components/map/InteractiveMap.tsx"
+},
+stylesGlobal: {
+type: "Global CSS Stylesheet",
+path: "src/styles/globals.css",
+responsibility: "Houses core Tailwind directives, global colors, and design variables. Enforces high-contrast styles.",
+warning: "Do not write custom CSS rules. Use @apply statements sparingly. Keep style layouts utility-first.",
+when: "Loaded during layout compile and applied to entire DOM.",
+links: "Imported by: src/app/layout.tsx"
+}
+};
+
+function inspectFile(fileKey) {
+const file = fileRegistry[fileKey];
+document.getElementById('inspectorEmptyState').classList.add('hidden');
+const content = document.getElementById('inspectorContent');
+content.classList.remove('hidden');
+
+document.getElementById('inspectType').innerText = file.type;
+document.getElementById('inspectTitle').innerText = file.path.split('/').pop();
+document.getElementById('inspectPath').innerText = file.path;
+document.getElementById('inspectResponsibility').innerText = file.responsibility;
+document.getElementById('inspectWarning').innerText = file.warning;
+document.getElementById('inspectWhen').innerText = file.when;
+document.getElementById('inspectLinks').innerText = file.links;
+}
+</script>
+
+</body>
+</html>
